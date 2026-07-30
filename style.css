@@ -1,0 +1,21 @@
+img {
+    width: 300px;
+}
+
+header {
+    background-color: black;
+    color: aqua;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+main {
+    background-color: #FFFFFF;
+    color: aquamarine ;
+}
+
+.artigo-autor {
+font-weight: bold;
+}
