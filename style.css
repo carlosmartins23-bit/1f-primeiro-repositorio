@@ -1,7 +1,6 @@
 img {
     width: 300px;
 }
-
 header {
     background-color: black;
     color: aqua;
@@ -10,12 +9,20 @@ header {
     margin: 0 auto;
     padding: 16px;
 }
-
 main {
     background-color: #FFFFFF;
     color: aquamarine ;
 }
-
 .artigo-autor {
-font-weight: bold;
+    font-weight: bold;
 }
+article {
+    display: flex;
+}
+
+footer {
+    background-color: aqua;
+    max-width: 800px;
+    text-width: 800px;
+}
+
